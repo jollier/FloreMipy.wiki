@@ -1,6 +1,6 @@
 void save(Article art);
 
-	boolean delArticle(ArticleLightDto art);
+        void deleteArticle(ArticleDto articleDto);
 
 	List<ArticleLightDto> findAllArticlesLightByCategory(String cat);
 
@@ -13,3 +13,12 @@ void save(Article art);
 	ArticleDto findArticleById(int id);
 	
 	ArticleDto createNewArticle(ArticleDto newArticle);
+//nouveaux services ajoutés le 09/03
+        void updateArticle(ArticleDto articleDto);
+
+        ArticleDto findArticleByName(String name);
+
+
+
+
+
