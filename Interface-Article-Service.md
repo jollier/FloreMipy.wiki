@@ -14,6 +14,7 @@ void save(Article art);
 	
 	ArticleDto createNewArticle(ArticleDto newArticle);
 //nouveaux services ajoutés le 09/03
+
         void updateArticle(ArticleDto articleDto);
 
         ArticleDto findArticleByName(String name);
