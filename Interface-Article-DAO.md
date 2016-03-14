@@ -12,4 +12,9 @@ interface IArticleDao {
 	
 	void updateArticle(ArticleDto articleDto);
 
+//14/03
+
+	List<ArticleDto> findAllArticlesByCategory(String category);
+
+
 }
