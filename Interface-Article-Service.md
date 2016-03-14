@@ -1,12 +1,6 @@
-void save(Article art);
-
         void deleteArticle(ArticleDto articleDto);
 
-	List<ArticleLightDto> findAllArticlesLightByCategory(String cat);
-
-	ArticleLightDto findArticleLightById(int id);
-
-	List<ArticleLightDto> findAllDto();
+	List<Article> findAllArticlesByCategory(String cat);
 	
 	List<ArticleDto> findAll();
 	
