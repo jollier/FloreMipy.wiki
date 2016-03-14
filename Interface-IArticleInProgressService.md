@@ -1,5 +1,5 @@
 
-        List<ArticleInProgressDto> findAllArticleInProgressByArticleId(int id);
+        List<ArticleInProgressDto> findArticleInProgressByArticleId(int id);
 	
 	ArticleInProgressDto findArticleInProgressById(int id);
 	
