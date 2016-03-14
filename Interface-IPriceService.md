@@ -1,3 +1,4 @@
+
 PriceDto createPriceForArticleId(PriceDto priceDto, int idArticle);
 
 	BigDecimal findPriceByArticleId(int id);
